@@ -1,0 +1,8 @@
+{
+  "name": "AbHumanize Studio",
+  "description": "Antibody humanization HPC pipeline workbench for batch VHH/VHVL task submission, AlphaFold3 Slurm cluster monitoring, and clinical developability decision analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

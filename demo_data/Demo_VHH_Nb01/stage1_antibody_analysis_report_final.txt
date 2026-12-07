@@ -1,0 +1,50 @@
+抗体名称: Demo_Nb01 VH
+------------------------------------------------------------
+Vernier 氨基酸: V2V, F27E, T28T, F29Y, S30S, W47G, V48V, S49A, F68F, I70I, R72Q, N74N, L79I, A97A, R98A, W117W
+CDR1 氨基酸: R31R, N32N, C33C, M34M, G35G
+CDR2 氨基酸: F50F, I51I, Y52Y, T53T, V54V, T55T, G56G, N57N, T58T, Y59Y, Y60Y, G61G, D62D, S63S, V64V, K65K, G66G
+CDR3 氨基酸: G99G, P100P, R101R, G102G, G103G, G104G, W105W, R106R, C107C, P108P, S109S, D110D, K111K, N112N, G113G, Y114Y, N115N, Y116Y
+CDR 左侧1位氨基酸: S30S, S49A, R98A
+CDR 左侧2位氨基酸: F29Y, V48V, A97A
+CDR 左侧3位氨基酸: T28T, W47G, C96C
+CDR 右侧1位氨基酸: W36W, R67R, W117W
+CDR 右侧2位氨基酸: I37F, F68F, G118G
+CDR 右侧3位氨基酸: R38R, T69T, Q119Q
+Vernier 左侧1位氨基酸: Q1Q, G26G, F27E, T28T, F29Y, E46E, W47G, V48V, R67R, T69T, S71S, D73D, S78T, C96C, A97A, Y116Y
+Vernier 左侧2位氨基酸: S25S, G26G, F27E, T28T, L45R, E46E, W47G, G66G, F68F, I70I, R72Q, N77N, Y95Y, C96C, N115N
+Vernier 左侧3位氨基酸: A24A, S25S, G26G, F27E, G44E, L45R, E46E, K65K, R67R, T69T, S71S, K76K, Y94Y, Y95Y, Y114Y
+Vernier 右侧1位氨基酸: Q3Q, T28T, F29Y, S30S, R31R, V48V, S49A, F50F, T69T, S71S, D73D, A75A, Y80Y, R98A, G99G, G118G
+Vernier 右侧2位氨基酸: L4L, F29Y, S30S, R31R, N32N, S49A, F50F, I51I, I70I, R72Q, N74N, K76K, L81L, G99G, P100P, Q119Q
+Vernier 右侧3位氨基酸: V5V, S30S, R31R, N32N, C33C, F50F, I51I, Y52Y, S71S, D73D, A75A, N77N, Q82Y, P100P, R101R, G120G
+非 CDR 和 Vernier 氨基酸: Q1Q, Q3Q, L4L, V5V, E6E, S7S, G8G, G9G, G10G, L11S, V12V, K13E, P14A, G15G, G16G, S17S, L18L, R19R, L20L, S21S, C22C, A23A, A24A, S25S, G26G, W36W, I37F, R38R, Q39Q, A40V, P41P, G42G, K43K, G44E, L45R, E46E, R67R, T69T, S71S, D73D, A75A, K76K, N77N, S78T, Y80Y, L81L, Q82Y, M83L, N84N, S85S, L86L, R87K, A88P, E89E, D90D, T91S, A92A, V93M, Y94Y, Y95Y, C96C, G118G, Q119Q, G120G, T121T, L122L, V123V, T124T, V125V, S126S, S127S
+非 CDR 和 Vernier 和 CDR左右侧各3位 和 Vernier左右侧各3位氨基酸: E6E, S7S, G8G, G9G, G10G, L11S, V12V, K13E, P14A, G15G, G16G, S17S, L18L, R19R, L20L, S21S, C22C, A23A, Q39Q, A40V, P41P, G42G, K43K, M83L, N84N, S85S, L86L, R87K, A88P, E89E, D90D, T91S, A92A, V93M, T121T, L122L, V123V, T124T, V125V, S126S, S127S
+==================== 突变细分统计 ====================
+Vernier 且为 '+' 的位点: F29Y, S49A, R72Q, L79I
+Vernier 且为 '.' 的位点: F27E, W47G, R98A
+CDR 左侧1位且为 '+' 的位点: S49A
+CDR 左侧2位且为 '+' 的位点: F29Y
+CDR 左侧3位且为 '+' 的位点: 无
+CDR 右侧1位且为 '+' 的位点: 无
+CDR 右侧2位且为 '+' 的位点: 无
+CDR 右侧3位且为 '+' 的位点: 无
+CDR 左侧1位且为 '.' 的位点: R98A
+CDR 左侧2位且为 '.' 的位点: 无
+CDR 左侧3位且为 '.' 的位点: W47G
+CDR 右侧1位且为 '.' 的位点: 无
+CDR 右侧2位且为 '.' 的位点: I37F
+CDR 右侧3位且为 '.' 的位点: 无
+Vernier 左侧1位且为 '+' 的位点: F29Y
+Vernier 左侧2位且为 '+' 的位点: R72Q
+Vernier 左侧3位且为 '+' 的位点: 无
+Vernier 右侧1位且为 '+' 的位点: F29Y, S49A
+Vernier 右侧2位且为 '+' 的位点: F29Y, S49A, R72Q
+Vernier 右侧3位且为 '+' 的位点: 无
+Vernier 左侧1位且为 '.' 的位点: F27E, W47G
+Vernier 左侧2位且为 '.' 的位点: F27E, L45R, W47G
+Vernier 左侧3位且为 '.' 的位点: F27E, G44E, L45R
+Vernier 右侧1位且为 '.' 的位点: R98A
+Vernier 右侧2位且为 '.' 的位点: 无
+Vernier 右侧3位且为 '.' 的位点: Q82Y
+非上述突变且为 '+' 的位点: M83L
+非上述突变且为 '.' 的位点: L11S, K13E, P14A, A40V, A88P, V93M
+
